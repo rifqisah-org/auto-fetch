@@ -15,26 +15,27 @@
   "default": {
     "cdnList": [
       {
-        "P": 0,
         "K1": 1,
         "K2": 1,
-        "url": "https://zspms-volcdn-gamestarter.kurogame.net/"
-      },
-      {
-        "P": 13416,
-        "K1": 1,
-        "K2": 1,
-        "url": "https://zspms-txcdn-gamestarter.kurogame.net/"
-      },
-      {
         "P": 2177,
+        "url": "https://zspms-akcdn-gamestarter.pgr-game.com/"
+      },
+      {
         "K1": 1,
         "K2": 1,
-        "url": "https://zspms-akcdn-gamestarter.pgr-game.com/"
+        "P": 0,
+        "url": "https://zspms-volcdn-gamestarter.pgr-game.com/"
+      },
+      {
+        "K1": 1,
+        "K2": 1,
+        "P": 13416,
+        "url": "https://zspms-txcdn-gamestarter.pgr-game.com/"
       }
     ],
+    "resourcesBasePath": "launcher/game/G143/50015/4.9.1/QQGkKrpYIBdJPKpXTzGsGHGwAMhTQTXE/zip",
     "changelog": {},
-    "changelogVisible": 0,
+    "resources": "launcher/game/G143/50015/4.9.1/QQGkKrpYIBdJPKpXTzGsGHGwAMhTQTXE/resource.json",
     "config": {
       "indexFileMd5": "b823c24ef71fc4825416f3b103c02956",
       "unCompressSize": 68417752404,
@@ -190,9 +191,8 @@
         }
       ]
     },
-    "resources": "launcher/game/G143/50015/4.9.1/QQGkKrpYIBdJPKpXTzGsGHGwAMhTQTXE/resource.json",
-    "resourcesBasePath": "launcher/game/G143/50015/4.9.1/QQGkKrpYIBdJPKpXTzGsGHGwAMhTQTXE/zip",
-    "version": "4.9.0"
+    "version": "4.9.0",
+    "changelogVisible": 0
   },
   "RHIOptionSwitch": 0,
   "predownloadSwitch": 1,
